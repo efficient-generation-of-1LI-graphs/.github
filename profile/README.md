@@ -1,6 +1,6 @@
 # Programs and files for the work in "Efficient generation of one-line irreducible graphs"
 
-The following repositories contain the programs and generated graphs that support the results in "Efficient generation of one-line irreducible graphs".
+The following repositories contain the programs and generated graphs that support the results in "[Efficient generation of one-line irreducible graphs](https://arxiv.org/abs/2612.45558)".
 
 [1LI-graph-generation](https://github.com/efficient-generation-of-1LI-graphs/1LI-graph-generation): Contains the program written to generate one-line irreducible (1-LI) graphs based on the logic in Theorem 2.1.
 
